@@ -1,0 +1,21 @@
+# build outputs
+build/
+build_out/
+cmake-build*/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.so
+*.a
+*.run
+
+# logs/cache
+logs/
+*.log
+.cache/
+__pycache__/
+
+# editor/system
+.vscode/
+.idea/
+.DS_Store
